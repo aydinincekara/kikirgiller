@@ -14,11 +14,10 @@
    Not: Microsoft, Clarity'nin 18 yaş altına yönelik sitelerde kullanılmasını istemiyor.
    Oyuncular arasında 18 yaşından küçükler olacaksa clarity satırını boş bırak.
 
-   BİNA
-   kat: binadaki kat sayısı (1 ile 5 arası).
-   bina: kat krokilerinin ve öğrenilen yerlerin kodu. Buraya yazılınca bütün oyuncular aynı krokiyi görür.
+   ALAN
+   alan: alan planının ve kapıların kodu. Buraya yazılınca bütün oyuncular aynı planı görür.
 
-   CANLI HARİTA (oyuncular birbirini krokide görür, buluşma çağrıları gelir)
+   CANLI HARİTA (oyuncular birbirini alan planında görür, buluşma çağrıları gelir)
    Oyunda aynı menüdeki Canlı bağlantı adımları bu iki satırın nereden alınacağını gösterir.
    Bu iki değer gizli değildir, veriyi Firebase kuralları korur.
    ornek: canlı bağlantı kurulana kadar örnek oyuncular dolaşsın mı (true ya da false).
@@ -29,8 +28,7 @@
 window.KIKIR_AYAR = {
   googleAnalytics: "G-Z2LN71BZRY",
   clarity: "",
-  kat: 3,
-  bina: "",
+  alan: "",
   firebase: {
     apiKey: "AIzaSyDWrft20xO6umKbM9tWnqjd82jtQgsDt2A",
     databaseURL: "https://kikirgiller-default-rtdb.firebaseio.com"
