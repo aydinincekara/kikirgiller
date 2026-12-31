@@ -1,5 +1,6 @@
 /* KIKIRGİLLER AYARLARI
-   Bu dosyayı bir kez doldur. Yeni sürüm yüklerken üzerine yazma ya da yazdıklarını yeni dosyaya taşı.
+   Bu dosyayı oyun hazırlayabilir: Ayarlar, Etkinliği kuran için, Yayına hazırla. Elle de doldurabilirsin.
+   Yeni sürüm yüklerken üzerine yazma ya da yazdıklarını yeni dosyaya taşı.
    Ölçüm kimlikleri boşken oyun hiçbir ölçüm yapmaz ve oyuncuya ölçüm izni sormaz.
 
    GOOGLE ANALYTICS (kaç kişi giriyor, şu an kaç kişi oynuyor, hangi sürüm, ekranın neresine basılıyor)
@@ -15,10 +16,25 @@
 
    BİNA
    kat: binadaki kat sayısı (1 ile 5 arası).
-   bina: Keşif turunun sonunda kopyalanan bina kodu. Buraya yapıştırınca binayı bütün oyuncuların telefonu tanır. */
+   bina: kat krokilerinin ve öğrenilen yerlerin kodu. Buraya yazılınca bütün oyuncular aynı krokiyi görür.
+
+   CANLI HARİTA (oyuncular birbirini krokide görür, buluşma çağrıları gelir)
+   Oyunda aynı menüdeki Canlı bağlantı adımları bu iki satırın nereden alınacağını gösterir.
+   Bu iki değer gizli değildir, veriyi Firebase kuralları korur.
+   ornek: canlı bağlantı kurulana kadar örnek oyuncular dolaşsın mı (true ya da false).
+
+   MENÜ PAROLASI
+   parola: "Etkinliği kuran için" menüsünü açan 4 ile 8 rakam. Boş bırakılırsa menü parolasız açılır.
+   Bu dosya herkese açık olduğu için parola gizli sayılmaz, yalnız oyuncular karıştırmasın diyedir. */
 window.KIKIR_AYAR = {
-  googleAnalytics: "",
+  googleAnalytics: "G-Z2LN71BZRY",
   clarity: "",
   kat: 3,
-  bina: ""
+  bina: "",
+  firebase: {
+    apiKey: "AIzaSyDWrft20xO6umKbM9tWnqjd82jtQgsDt2A",
+    databaseURL: "https://kikirgiller-default-rtdb.firebaseio.com"
+  },
+  ornek: true,
+  parola: "1234"
 };
